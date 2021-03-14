@@ -1,14 +1,14 @@
 # **Welcome to the Java Multithreading wiki!**
 
-**What is a thread ?**
+## # **What is a thread ?**
 A thread is a lightweight process. It is a different path of execution of the same program.
 It can be used to run multiple tasks of the same program in parallel.
 
-How do you create threads in Java ?
+**## How do you create threads in Java ?**
 You can create threads in Java either by extending the Thread class or by implementing a runnable interface.
 As you can only extend a class once, the runnable interface implementation is the preferred method.
 
-How do you create a thread with a Runnable interface ?
+**## How do you create a thread with a Runnable interface ?**
 
 	Runnable runnable = new Runnable() { 
 			public void run()
